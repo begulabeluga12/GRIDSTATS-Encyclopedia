@@ -1,1 +1,17 @@
-
+[
+  {
+    "id": "charles-leclerc",
+    "name": "Charles Leclerc",
+    "number": "#16",
+    "nationality": "Monegasque",
+    "series": "Formula 1",
+    "team": "Scuderia Ferrari",
+    "starts": 148,
+    "wins": 8,
+    "poles": 26,
+    "podiums": 41,
+    "championships": 0,
+    "seasonPoints": 312,
+    "imagePath": "assets/images/charles-leclerc.png",
+    "bio": "2017 FIA Formula 2 champion and Scuderia Ferrari driver, renowned for single-lap qualifying pace."
+  }
