@@ -1,1 +1,16 @@
-
+[
+  {
+    "id": "life-f190",
+    "name": "Life F190",
+    "series": "Formula 1"
+    "category": "1990 FIA F1 Technical Regulations"
+    "constructor": "Life Racing Engines"
+    "year": "1990"
+    "chassis": "monocoque from carbon fibers"
+    "engine": "Life F35 3.5 W12 (Rounds 1-12), Judd CV 3.5 V8 (Rounds 13-14)"
+    "power": "470 bhp (Life W12), 600 bhp (Judd V8)"
+    "weight": "~540 Kilograms (~1168 lbs)"
+    "tyres": "Goodyear Eagle Slicks"
+    "imagePath": "assets/images/life-f190.jpg"
+    "summary": "Originally an engine, then became a full-on car, it never managed to qualify for a single F1 Race, as it enever managed to beat Pre-qualification, it was last used in 2009 at the Goodwood Festival of Speed"
+  }
