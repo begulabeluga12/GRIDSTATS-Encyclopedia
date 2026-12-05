@@ -1,1 +1,23 @@
-
+[
+  {
+    "id": "monza-2026",
+    "series": "Formula 1",
+    "title": "Italian Grand Prix",
+    "circuit": "Autodromo Nazionale Monza",
+    "date": "Sep 06, 2026",
+    "sessions": {
+      "FP1": [
+        { "pos": 1, "driver": "Charles Leclerc", "team": "Ferrari", "time": "1:20.142", "gap": "-", "laps": 24 },
+        { "pos": 2, "driver": "Max Verstappen", "team": "Red Bull Racing", "time": "1:20.310", "gap": "+0.168s", "laps": 22 }
+      ],
+      "Qualifying": [
+        { "pos": 1, "driver": "Charles Leclerc", "team": "Ferrari", "time": "1:19.327", "gap": "-", "laps": 18 },
+        { "pos": 2, "driver": "Lando Norris", "team": "McLaren", "time": "1:19.401", "gap": "+0.074s", "laps": 19 }
+      ],
+      "Race": [
+        { "pos": 1, "driver": "Charles Leclerc", "team": "Ferrari", "time": "1:14:40.727", "gap": "Winner", "laps": 53 },
+        { "pos": 2, "driver": "Oscar Piastri", "team": "McLaren", "time": "+2.664s", "gap": "+2.664s", "laps": 53 }
+      ]
+    }
+  }
+]
