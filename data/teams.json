@@ -1,1 +1,13 @@
-
+[
+  {
+    "id": "ferrari",
+    "name": "Scuderia Ferrari",
+    "series": "Formula 1",
+    "hq": "Maranello, Italy",
+    "principal": "Frédéric Vasseur",
+    "chassis": "SF-26",
+    "constructorsTitles": 16,
+    "seasonPoints": 584,
+    "imagePath": "assets/images/ferrari-logo.png",
+    "summary": "The oldest and most successful constructor in Formula 1 history, competing continuously since 1950."
+  }
