@@ -1,1 +1,10 @@
-
+[
+  {
+    "id": "f1",
+    "name": "Formula 1 World Championship",
+    "governingBody": "FIA",
+    "founded": 1950,
+    "weekendFormat": "3x 60-min Practice (FP1–FP3), Knockout Qualifying (Q1/Q2/Q3), 305km Grand Prix. Optional sprint race weekends inclide only 1 60 minute Practice, Sprint Qualifying, then the Sprint and Qualifying on saturday and Finally the Main Race on Sunday",
+    "pointsSystem": "25 - 18 - 15 - 12 - 10 - 8 - 6 - 4 - 2 - 1 (Top 10)",
+    "summary": "The premier single-seater open-wheel racing championship featuring 2026 active-aero hybrid cars."
+  }
