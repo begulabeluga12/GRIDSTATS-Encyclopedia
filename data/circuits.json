@@ -1,1 +1,12 @@
-
+[
+  {
+    "id": "monza",
+    "name": "Autodromo Nazionale Monza",
+    "location": "Monza, Lombardy, Italy",
+    "lengthKm": "5.793 km",
+    "turns": 11,
+    "firstGp": 1950,
+    "lapRecord": "1:21.046 (Rubens Barrichello, 2004)",
+    "imagePath": "assets/images/monza-layout.svg",
+    "summary": "Known as 'The Temple of Speed', Monza is characterized by high-speed straights and heavy braking chicanes."
+  }
